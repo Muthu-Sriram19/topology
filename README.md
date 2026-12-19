@@ -112,7 +112,7 @@ STEP 9: Select “add simple PDU” from tool bar and place it in source and des
 
 
 # NETWORK DIAGRAM
-<img width="1600" height="999" alt="9989c31f-b765-4bc3-afde-936d1d525343" src="https://github.com/user-attachments/assets/0e739928-0cc7-4d58-934c-965867c5d511" />
+<img width="1586" height="992" alt="image" src="https://github.com/user-attachments/assets/6669ecf0-8f82-48c7-be19-e672a9fe9414" />
 
 
 
@@ -157,7 +157,6 @@ STEP 9: Select “add simple PDU” from tool bar and place it in source and des
 
 # NETWORK DIAGRAM
 
-<img width="1586" height="992" alt="image" src="https://github.com/user-attachments/assets/6669ecf0-8f82-48c7-be19-e672a9fe9414" />
 
 
 
